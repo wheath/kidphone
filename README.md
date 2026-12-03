@@ -1,6 +1,6 @@
-# Nepal Simple Phone
+# kidphone
 
-A very simple cellphone for Nepal: takes a SIM, sends and receives SMS right away, reports GPS location, and treats voice as a carrier-approval question.
+A simple "dumb" phone with GPS for kids in Nepal: takes a SIM, sends and receives SMS right away, reports GPS location, and treats voice as a carrier-approval question.
 
 ## Goals
 
